@@ -2,10 +2,9 @@ Problems resolved during implementation:
 
 Compiler error message #1: “return type of ‘main’ is not ‘int’”
 
-The method signature was
+The method signature was uint8_t main(void)
 
-uint8_t main(void)
-uint8_t is a typedef of unsigned char, an unsigned integer with 8 bits minimum. I don’t understand either why size was an important assumption in the code or why it didn’t compile as written, but I changed that to int (which is 32 bits on the machine I used) and the problem went away:
+uint8_t is a typedef of unsigned char, an unsigned integer with 8 bits minimum. I don’t understand either why size was an important assumption in the code or why it didn’t compile as written, but I changed the return value to int (which is 32 bits on the machine I used) and the problem went away:
 
  int main(void)
  
