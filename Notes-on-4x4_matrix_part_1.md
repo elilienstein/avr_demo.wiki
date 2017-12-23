@@ -1,4 +1,4 @@
-Problems resolved during implementation were two compilation issues and a problem flashing the chip:
+Problems resolved during implementation:
 
 Compiler error message #1: “return type of ‘main’ is not ‘int’”
 
