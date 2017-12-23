@@ -1,4 +1,4 @@
-Problems resolved during implementation:
+This is an interesting programming and electronics project demonstrating multiplexing and persistence of vision - and is especially recommended if you want to get some soldering practice. The project uses the C programming language and no Arduino libraries or IDE are required.  I ran into a few obstacles compiling the source code and flashing the chip, as detailed below.
 
 Compiler error message #1: “return type of ‘main’ is not ‘int’”
 
